@@ -1,75 +1,80 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Rahul N R — Senior AI Infrastructure & Agentic Systems Engineer" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-# Rahul N R
+<p align="center">
+  <a href="https://rahulnr.com"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/ntjrrvarma"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:n.r.rahulvarma@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/sponsors/ntjrrvarma"><strong>Sponsor</strong></a>
+</p>
 
-### AI Infrastructure Engineer | Building Autonomous Systems
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ntjrrvarma)
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ntjrrvarma)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:n.r.rahulvarma@gmail.com)
+### Currently Shipping *(Live Public Commits)*
 
-</div>
+<!-- RECENT_COMMITS:START -->
+| Repo | Commit | Date |
+| :--- | :--- | :---: |
+| [`opencursor-ai`](https://github.com/ntjrrvarma/opencursor-ai) | docs: add git clone steps for IDE repository in README ([`beff65e`](https://github.com/ntjrrvarma/opencursor-ai/commit/beff65e30b2afd7c38041ff079b285e4ed6b0ced)) | `2026-12-05` |
+| [`bolkhata-ai`](https://github.com/ntjrrvarma/bolkhata-ai) | feat: add Live Voice Bill Calculator pop-up with kg/grams pricing and 1… ([`bb80f2f`](https://github.com/ntjrrvarma/bolkhata-ai/commit/bb80f2f6fe950bad57baed0ffd8eb70aa42e8439)) | `2026-12-03` |
+| [`pulse`](https://github.com/ntjrrvarma/pulse) | chore: ignore local .agents and AI_ECOSYSTEM_PLAYBOOK.md ([`3c09f17`](https://github.com/ntjrrvarma/pulse/commit/3c09f17d4d8cc002e8fb8da7f7972cbf544afeef)) | `2026-11-25` |
+| [`podwarden`](https://github.com/ntjrrvarma/podwarden) | chore: ignore local .agents and AI_ECOSYSTEM_PLAYBOOK.md ([`6816939`](https://github.com/ntjrrvarma/podwarden/commit/6816939e2b6c5b23db7aba278455f98f81caad64)) | `2026-11-25` |
+<!-- RECENT_COMMITS:END -->
 
 ---
 
 ### About
 
-7 years of production SRE and infrastructure engineering — now building AI agents, RAG pipelines, and autonomous systems from scratch.
+**<!-- YEARS_EXP:START -->8+ years<!-- YEARS_EXP:END -->** of production SRE and cloud infrastructure engineering (since Dec 2018) — now building **local-first AI developer tools, multi-agent runtimes, and self-healing cloud controllers** from scratch.
 
 I don't just use AI tools. I build them.
 
-- 🤖 **Currently building:** Multi-agent AI orchestration systems and self-healing cloud controllers
-- 🚀 **Recently deployed:** [Nakama-Toji](https://github.com/ntjrrvarma) — Telegram AI fitness coach with persistent memory, live on Railway
-- 🧠 **Core stack:** Python, Ollama, ChromaDB, FastAPI, Kubernetes, Redis, GCP/AWS
-- 📍 **Based in:** Chennai, India — open to global remote roles & high-impact open-source collaboration
+- **Focus:** Local-first AI IDEs, full-duplex voice agents, Kubernetes AIOps, and deterministic multi-agent orchestration.
+- **Location:** Chennai, India — open to **global remote** engineering roles and high-impact open-source collaborations.
 
 ---
 
-### Featured Projects & Open Source
+### Selected Systems
 
-| Project | What it does | Stack | Status |
-|---|---|---|:---:|
-| [**Nakama-Toji**](https://github.com/ntjrrvarma) | AI fitness coach on Telegram — persistent memory, never forgets | Python · Groq · ChromaDB · Railway | `Live` |
-| [**LogSentinel**](https://github.com/ntjrrvarma) | Self-healing Kubernetes controller — MTTR 20min → 66sec | Python · Kubernetes · Prometheus · Redis | `PRs Welcome` |
-| [**VectorVault**](https://github.com/ntjrrvarma) | RAG platform for codebase search — reduced onboarding by 40% | Python · ChromaDB · Vertex AI · LangChain | `Open Source` |
-| [**Vulpine (Lynn)**](https://github.com/ntjrrvarma) | Local multi-agent AI assistant — RAG, memory, desktop interface | Python · Ollama · FastAPI · PyQt5 | `Active` |
-| [**Renard (Renkai)**](https://github.com/ntjrrvarma) | Executive AI proxy — multi-agent orchestration system | Python · Ollama · ChromaDB · Streamlit | `Active` |
-| [**Namma Auto Engine**](https://github.com/ntjrrvarma) | High-throughput geospatial system — 33K events/sec | Python · Redis Streams · WebSockets · FastAPI | `Archived` |
+#### AI Developer Tools & Voice Agents
+| Project | What It Solves | Core Stack |
+| :--- | :--- | :--- |
+| [**OpenCursor AI**](https://github.com/ntjrrvarma/opencursor-ai) | Local-first Cursor-style AI IDE & 119 KB `.vsix` extension with OS Keychain BYOK, Ollama/LM Studio/llama.cpp auto-discovery & per-task model routing. | TypeScript · VS Code API · Local LLMs |
+| [**BolKhata AI**](https://github.com/ntjrrvarma/bolkhata-ai) | Full-duplex Hinglish/Hindi voice counter copilot for Indian kirana stores — hands-free khata ledgers, inventory & payment recovery. | Python · Google ADK · Gemini Live API · Vertex AI |
 
----
+#### Self-Healing Cloud, AIOps & Telemetry
+| Project | What It Solves | Core Stack |
+| :--- | :--- | :--- |
+| [**LogSentinel**](https://github.com/ntjrrvarma/log-sentinel) | Self-healing Kubernetes controller cutting incident MTTR from 20 min → 66 sec via automated log analysis & remediation. | Python · Kubernetes · Prometheus · Redis |
+| [**PodWarden**](https://github.com/ntjrrvarma/podwarden) | Kubernetes incident triage agent ingesting Prometheus Alertmanager webhooks with strict Pydantic schemas for safe remediation. | Python · FastAPI · Pydantic · Alertmanager |
+| [**Pulse AI**](https://github.com/ntjrrvarma/pulse) | Multivariate time-series anomaly detection engine using PyTorch LSTM sequential baselines and MSE scoring. | Python · PyTorch · Streamlit |
+| [**Sentinel-Rx**](https://github.com/ntjrrvarma/sentinel-rx) | Self-healing GenAI RAG architecture engineered for strict healthcare compliance (GxP). | Python · RAG · Compliance Guardrails |
 
-### Tech Stack
-
-**AI & Autonomous Systems**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-orange?style=flat)
-![Ollama](https://img.shields.io/badge/Ollama-black?style=flat)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-
-**Infrastructure, SRE & Cloud**  
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+#### Autonomous Agents & Distributed Systems
+| Project | What It Solves | Core Stack |
+| :--- | :--- | :--- |
+| [**Vulpine (Lynn)**](https://github.com/ntjrrvarma/Vulpine) | Local-first multi-agent desktop AI assistant with RAG, persistent memory & voice I/O. | Python · Ollama · FastAPI · PyQt5 |
+| [**Nakama-Toji**](https://github.com/ntjrrvarma/nakama-toji) | Telegram AI fitness coach with persistent memory, progressive overload tracking & ChromaDB recall. | Python · Groq · ChromaDB · Railway |
+| [**Renard**](https://github.com/ntjrrvarma/renard) | Executive AI proxy and multi-agent task orchestration system with local LLM memory. | Python · Ollama · ChromaDB |
+| [**VectorVault**](https://github.com/ntjrrvarma/vector-vault) | Codebase RAG search platform built to cut engineering onboarding time by 40%. | Python · ChromaDB · Vertex AI · LangChain |
+| [**Ticket Rush**](https://github.com/ntjrrvarma/ticket-rush) | High-concurrency distributed locking experiment modeling flash-sale contention. | Python · Distributed Locks |
+| [**Namma Auto Engine**](https://github.com/ntjrrvarma/namma-auto-engine) | High-throughput geospatial streaming engine sustaining 33K events/sec. | Python · Redis Streams · WebSockets · FastAPI |
 
 ---
 
-### Support & Sponsorship
+### Core Stack
 
-If any of my open-source projects, controllers, or AI frameworks saved your team debugging hours or cloud costs, consider sponsoring my work. Sponsorship directly offsets the API, GPU, and cloud hosting costs required to develop and test autonomous multi-agent pipelines in public.
-
-[![Sponsor ntjrrvarma](https://img.shields.io/badge/Sponsor_on_GitHub-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ntjrrvarma)
+| Layer | Technologies |
+| :--- | :--- |
+| **AI & Agentic Systems** | Python · PyTorch · Google ADK · Gemini Live API · Ollama · ChromaDB · LangChain · MCP |
+| **Cloud, SRE & Telemetry** | Kubernetes · Docker · Terraform · Prometheus · Alertmanager · Redis · GCP / Vertex AI · AWS |
+| **Apps & Developer Tooling** | TypeScript · FastAPI · Next.js · VS Code Extensions · WebSockets |
 
 ---
 
----
+### Support & Collaboration
 
-<div align="center">
-
-*"I don't just use AI. I build it."*
-
-</div>
+If my open-source controllers, local-first AI tools, or agent frameworks saved your team debugging hours or cloud spend, consider [sponsoring my work on GitHub](https://github.com/sponsors/ntjrrvarma) or reaching out at [rahulnr.com](https://rahulnr.com).
