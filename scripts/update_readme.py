@@ -40,6 +40,21 @@ def gh_get(url: str) -> object:
         return json.loads(resp.read().decode("utf-8"))
 
 
+NOISE_PREFIXES = ("chore:", "chore(", "merge ", "style:", "ci:")
+NOISE_SUBSTRINGS = (".agents", "ai_ecosystem_playbook", "readme.md")
+
+
+def is_signal_commit(msg: str) -> bool:
+    low = msg.lower().strip()
+    if not low:
+        return False
+    if any(low.startswith(p) for p in NOISE_PREFIXES):
+        return False
+    if any(s in low for s in NOISE_SUBSTRINGS):
+        return False
+    return True
+
+
 def clean_message(msg: str, limit: int = 72) -> str:
     first_line = msg.splitlines()[0].strip()
     first_line = first_line.replace("|", "\\|").replace("`", "'")
@@ -67,7 +82,7 @@ def fetch_recent_public_commits(limit: int = MAX_COMMITS) -> list[dict[str, str]
                 for c in reversed(payload_commits):
                     sha = c.get("sha", "")
                     msg = clean_message(c.get("message", ""))
-                    if not sha or not msg or sha in seen_shas:
+                    if not sha or not is_signal_commit(msg) or sha in seen_shas:
                         continue
                     seen_shas.add(sha)
                     commits.append(
@@ -100,7 +115,7 @@ def fetch_recent_public_commits(limit: int = MAX_COMMITS) -> list[dict[str, str]
                         continue
                     try:
                         repo_commits = gh_get(
-                            f"https://api.github.com/repos/{repo_full}/commits?per_page=2"
+                            f"https://api.github.com/repos/{repo_full}/commits?per_page=10"
                         )
                     except (urllib.error.URLError, TimeoutError, ValueError):
                         continue
@@ -112,7 +127,7 @@ def fetch_recent_public_commits(limit: int = MAX_COMMITS) -> list[dict[str, str]
                             continue
                         commit_obj = rc.get("commit", {})
                         msg = clean_message(commit_obj.get("message", ""))
-                        if not msg:
+                        if not is_signal_commit(msg):
                             continue
                         dt = (
                             commit_obj.get("author", {}).get("date")
