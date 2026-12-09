@@ -18,7 +18,7 @@
 <!-- RECENT_COMMITS:START -->
 | Repo | Commit | Date |
 | :--- | :--- | :---: |
-| [`opencursor-ai`](https://github.com/ntjrrvarma/opencursor-ai) | docs: add git clone steps for IDE repository in README ([`beff65e`](https://github.com/ntjrrvarma/opencursor-ai/commit/beff65e30b2afd7c38041ff079b285e4ed6b0ced)) | `2026-12-05` |
+| [`GoDeep`](https://github.com/ntjrrvarma/GoDeep) | fix(ci): remove duplicate env key and add Browse, New File/Folder, and… ([`8318e93`](https://github.com/ntjrrvarma/GoDeep/commit/8318e930a1a383364c31705c76e35976ae5631d7)) | `2026-12-06` |
 | [`bolkhata-ai`](https://github.com/ntjrrvarma/bolkhata-ai) | feat: add Live Voice Bill Calculator pop-up with kg/grams pricing and 1… ([`bb80f2f`](https://github.com/ntjrrvarma/bolkhata-ai/commit/bb80f2f6fe950bad57baed0ffd8eb70aa42e8439)) | `2026-12-03` |
 | [`pulse`](https://github.com/ntjrrvarma/pulse) | chore: ignore local .agents and AI_ECOSYSTEM_PLAYBOOK.md ([`3c09f17`](https://github.com/ntjrrvarma/pulse/commit/3c09f17d4d8cc002e8fb8da7f7972cbf544afeef)) | `2026-11-25` |
 | [`podwarden`](https://github.com/ntjrrvarma/podwarden) | chore: ignore local .agents and AI_ECOSYSTEM_PLAYBOOK.md ([`6816939`](https://github.com/ntjrrvarma/podwarden/commit/6816939e2b6c5b23db7aba278455f98f81caad64)) | `2026-11-25` |
@@ -42,7 +42,7 @@ I don't just use AI tools. I build them.
 #### AI Developer Tools & Voice Agents
 | Project | What It Solves | Core Stack |
 | :--- | :--- | :--- |
-| [**OpenCursor AI**](https://github.com/ntjrrvarma/opencursor-ai) | Local-first Cursor-style AI IDE & 119 KB `.vsix` extension with OS Keychain BYOK, Ollama/LM Studio/llama.cpp auto-discovery & per-task model routing. | TypeScript · VS Code API · Local LLMs |
+| [**GoDeep**](https://github.com/ntjrrvarma/GoDeep) | Pure-Rust, GPU-accelerated native desktop AI IDE (`eframe`/`egui`) with `blake3` Merkle indexing, multi-provider/Ollama LLM router, ReAct agent loop with rollback checkpoints & cross-platform installers (`Apache-2.0`). | Rust · egui/eframe · Local LLMs · blake3 |
 | [**BolKhata AI**](https://github.com/ntjrrvarma/bolkhata-ai) | Full-duplex Hinglish/Hindi voice counter copilot for Indian kirana stores — hands-free khata ledgers, inventory & payment recovery. | Python · Google ADK · Gemini Live API · Vertex AI |
 
 #### Self-Healing Cloud, AIOps & Telemetry
@@ -71,7 +71,7 @@ I don't just use AI tools. I build them.
 | :--- | :--- |
 | **AI & Agentic Systems** | Python · PyTorch · Google ADK · Gemini Live API · Ollama · ChromaDB · LangChain · MCP |
 | **Cloud, SRE & Telemetry** | Kubernetes · Docker · Terraform · Prometheus · Alertmanager · Redis · GCP / Vertex AI · AWS |
-| **Apps & Developer Tooling** | TypeScript · FastAPI · Next.js · VS Code Extensions · WebSockets |
+| **Apps & Developer Tooling** | Rust · TypeScript · FastAPI · Next.js · WebSockets |
 
 ---
 
