@@ -28,7 +28,7 @@
 
 ### About
 
-**<!-- YEARS_EXP:START -->8+ years<!-- YEARS_EXP:END -->** of production SRE and cloud infrastructure engineering (since Dec 2018) — now building **local-first AI developer tools, multi-agent runtimes, and self-healing cloud controllers** from scratch.
+**<!-- YEARS_EXP:START -->8+ years<!-- YEARS_EXP:END -->** of production SRE and cloud infrastructure engineering — now building **local-first AI developer tools, multi-agent runtimes, and self-healing cloud controllers** from scratch.
 
 I don't just use AI tools. I build them.
 
