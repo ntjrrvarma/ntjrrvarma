@@ -18,7 +18,7 @@
 <!-- RECENT_COMMITS:START -->
 | Repo | Commit | Date |
 | :--- | :--- | :---: |
-| [`GoDeep`](https://github.com/ntjrrvarma/GoDeep) | fix(ci): remove duplicate env key and add Browse, New File/Folder, and… ([`8318e93`](https://github.com/ntjrrvarma/GoDeep/commit/8318e930a1a383364c31705c76e35976ae5631d7)) | `2026-12-06` |
+| [`GoDeep`](https://github.com/ntjrrvarma/GoDeep) | docs: add GoDeep desktop IDE screenshots and v0.1.0 download link to RE… ([`f59cad2`](https://github.com/ntjrrvarma/GoDeep/commit/f59cad2a045be56e130accddc3f02a8b22df86d2)) | `2026-12-09` |
 | [`bolkhata-ai`](https://github.com/ntjrrvarma/bolkhata-ai) | feat: add Live Voice Bill Calculator pop-up with kg/grams pricing and 1… ([`bb80f2f`](https://github.com/ntjrrvarma/bolkhata-ai/commit/bb80f2f6fe950bad57baed0ffd8eb70aa42e8439)) | `2026-12-03` |
 | [`podwarden`](https://github.com/ntjrrvarma/podwarden) | feat: add k8s telemetry enricher with offline fallback and day 2 devlog ([`7e1b02b`](https://github.com/ntjrrvarma/podwarden/commit/7e1b02ba90dc3bc2a7d09669a4a6ad0c6eb44944)) | `2026-09-22` |
 | [`pulse`](https://github.com/ntjrrvarma/pulse) | feat: update CI workflow to install additional dependencies and fix mod… ([`e33e5ab`](https://github.com/ntjrrvarma/pulse/commit/e33e5abd0f90b81ff2519f8dda63a85f2c9da9da)) | `2026-09-21` |
